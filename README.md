@@ -1,6 +1,4 @@
-# Hi there 👋
-
-I'm Kaveesha Elikewela  
+# Hi, I'm Kaveesha Elikewela  
 🎓 Mechanical Engineering Student – University of Sri Jayawardenepura  
 ⚙️ Interested in Mechatronics, Embedded Systems, Robotics and 3d designs  
 
